@@ -1,5 +1,3 @@
-Git Commands
-------------
 * `cd foldername ` (change directory to foldername)
 * `cd .. ` (jump to parent directory)
 * `pwd ` (show current folder path)

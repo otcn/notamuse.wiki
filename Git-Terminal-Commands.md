@@ -14,6 +14,7 @@ Hi, wenn du noch mehr praktische Commands hast, immer gerne rein damit.
 * `git checkout xy ` (switch to branch xy)
 * `git merge master ` (merge branch with master)
 ### Pushing
-* `git push origin xy ` (push to branch xy)
-* `git add -A ` (add all changes to commit)
+* `git add -A ` (add all local changes to commit)
+* `git add deploy.php ` (add only the file "deploy.php" to commit)
 * `git commit -m "enter commit message here" ` (commit changes to stage with comment)
+* `git push origin xy ` (push to branch xy)

@@ -1,3 +1,11 @@
+## Interview Answers:
+
+Scheinbar hat Kirby mit der Kombination "Doppelpunkt-Leerzeichen" Probleme. Versucht es stattdessen mal mit dem html Ausdruck "&nbsp;" für "non-breaking space":	
+
+`AH:&nbsp;Hallo, ich bin Amelie …`
+
+# Links
+
 Interner link zu einem interview:
 
 `<a href="../anna-haas">Anna Hass' Interview</a>`

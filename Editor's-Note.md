@@ -4,6 +4,10 @@ Scheinbar hat Kirby mit der Kombination "Doppelpunkt-Leerzeichen" Probleme. Vers
 
 `AH:&nbsp;Hallo, ich bin Amelie …`
 
+Oder möglicherweise hilft es, den Doppelpunkt durch seine html-Entsprechung zu ersetzen:
+
+`AH&#58; Hallo, i bims …`
+
 ## Links
 
 Interner link zu einem interview:

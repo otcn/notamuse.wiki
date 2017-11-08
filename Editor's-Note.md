@@ -1,6 +1,6 @@
 ## Interview Answers:
 
-Scheinbar hat Kirby mit der Kombination "Doppelpunkt-Leerzeichen" Probleme. Versucht es stattdessen mal mit dem html Ausdruck "&nbsp;" für "non-breaking space":	
+Scheinbar hat Kirby mit der Kombination "Doppelpunkt-Leerzeichen" Probleme. Versucht es stattdessen mal mit dem html Ausdruck "`&nbsp;`" für "non-breaking space":	
 
 `AH:&nbsp;Hallo, ich bin Amelie …`
 

@@ -23,4 +23,5 @@ Externer link:
 `<a href="www.google.de">Hier geht's zu Google</a>`
 
 Oben seht ihr die html-Schreibweise für Links. Kirby scheint aber auch seinen eigenen Syntax diesbezüglich zu haben. Alternativ zu obigem funktioniert wahrscheinlich diese Schreibweise:
-`(link: _https://www.google.de/_ text: _Klick hier um zu Google zu gelangen_!)`
+
+`(link: https://www.google.de/ text: Klick hier um zu Google zu gelangen!)`

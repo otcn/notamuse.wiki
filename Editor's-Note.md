@@ -13,11 +13,11 @@ Oder möglicherweise hilft es, den Doppelpunkt durch seine html-Entsprechung zu 
 
 Interner link zu einem interview:
 
-`<a href="../anna-haas">Anna Hass' Interview</a>`
+`<a href="../interviews/anna-haas">Anna Hass' Interview</a>`
 
 Interner link zu einem bestimmten abschnitt in einem interview:
 
-`<a href="../anna-haas#id123">Anna Hass' Antwort</a>`
+`<a href="../interviews/anna-haas#id123">Anna Hass' Antwort</a>`
 
 Externer link:
 

@@ -27,6 +27,7 @@ Oben seht ihr die html-Schreibweise für Links. Kirby scheint aber auch seinen e
 
 `(link: https://www.google.de/ text: Klick hier um zu Google zu gelangen!)`
 
-Bedingte Trennstriche:
 
-`&shy;`
+## Bedingte Trennstriche:
+
+Bedingte Trennstriche können mit `&shy;` eingegeben werden. Das ist bei uns hauptsächlich in den question-titles (im Panel "Questions" und "Alternative Questions") sinnvoll. `&shy;` wird im Panel einfach an die entsprechenden Stellen im Text geschrieben.

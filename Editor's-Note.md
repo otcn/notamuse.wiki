@@ -26,3 +26,7 @@ Externer link:
 Oben seht ihr die html-Schreibweise für Links. Kirby scheint aber auch seinen eigenen Syntax diesbezüglich zu haben. Alternativ zu obigem funktioniert wahrscheinlich diese Schreibweise:
 
 `(link: https://www.google.de/ text: Klick hier um zu Google zu gelangen!)`
+
+Bedingte Trennstriche:
+
+`&shy;`

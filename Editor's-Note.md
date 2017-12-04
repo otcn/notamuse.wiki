@@ -4,7 +4,7 @@ Schönere Issues schreiben:
 
 https://upthemes.com/blog/2014/02/writing-useful-github-issues/
 
-## Inspect Code Bugs
+## Inspecting Code Bugs
 
 Code Probleme selbst nachvollziehen:
 

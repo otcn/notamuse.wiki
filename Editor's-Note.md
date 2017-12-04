@@ -1,6 +1,12 @@
 ## Writing Issues
 
+Schönere Issues schreiben:
 https://upthemes.com/blog/2014/02/writing-useful-github-issues/
+
+## Inspect Code Bugs
+
+Code Probleme selbst nachvollziehen:
+https://www.lifewire.com/get-inspect-element-tool-for-browser-756549
 
 ## Interview Answers
 

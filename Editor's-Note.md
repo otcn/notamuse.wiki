@@ -1,3 +1,7 @@
+## Writing Issues
+
+https://upthemes.com/blog/2014/02/writing-useful-github-issues/
+
 ## Interview Answers
 
 Scheinbar hat Kirby mit der Kombination "Doppelpunkt-Leerzeichen" Probleme. Versucht es stattdessen mal mit dem html Ausdruck "`&nbsp;`" für "non-breaking space":	
